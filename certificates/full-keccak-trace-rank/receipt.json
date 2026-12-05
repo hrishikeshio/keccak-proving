@@ -1,0 +1,34 @@
+{
+  "result": "pass",
+  "scope": "independent local full Keccak trace matrix rank",
+  "rows": 40064,
+  "columns": 40000,
+  "matrix_bytes": 200320000,
+  "matrix_sha256": "91ef52b3ea8f8bf656781fea944d2987a9292a66b33d77d33a8dd0ae30bc9651",
+  "serialization": "Row-major, input then 24 post-iota states, x + 5*y lane order, little-endian word bytes.",
+  "centering": "XOR each boundary of the computed trace with the corresponding boundary of the all-zero-input trace.",
+  "method": "M4RI mzd_echelonize_pluq, full=0",
+  "m4ri_version": "20140914",
+  "m4ri_build": "hae5d5c5_1006",
+  "m4ri_shared_object_sha256": "6a7cb634a0175cd7e03d3edc2e1a466c6da50a0daaae8bf49e2eac660013fb1f",
+  "rank": 40000,
+  "cpu_affinity": [
+    2
+  ],
+  "address_space_limit_kib": 630000,
+  "rank_peak_rss_kib": 262632,
+  "rank_wall_seconds": 6.23,
+  "rank_process_exit_code": 0,
+  "sources": {
+    "reference.cpp": "f5857ef697032a3cb011ad809b4b706fa4873d5446258b8a2caaa173d17c981e",
+    "rank_m4ri.c": "a61d494db0464cb3f9127c7c7b18956ce2345fea122509aa5cb2997b06d1d27b",
+    "replay.sh": "62ea16ab6fcb166793efe760b83095754a9b88369258e9c200876181ebee8a42",
+    "matrix.sha256": "5576b2c5cad1c7ee984829b30b07c78c66e1e777cd9ec4986986912ee6d4837c"
+  },
+  "m4ri_package": {
+    "channel": "conda-forge",
+    "platform": "linux-64",
+    "filename": "m4ri-20140914-hae5d5c5_1006.conda",
+    "sha256": "9e0a7eb21420960bb2493125c2da2705590f5196f28ded379e1c415979065eb7"
+  }
+}
