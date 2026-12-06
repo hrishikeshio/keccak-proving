@@ -10,7 +10,9 @@ The native PR states the same minimum using explicit lists of gates. A free wire
 
 Rotating these four outputs preserves the optimum. The formal theorem quantifies over every linear combination of the outputs whose mask is orthogonal to the corresponding rotated normal. This establishes exact cost five for all five rotations of 00101. [Rotation theorem, replay and receipt](rotations/README.md)
 
-A separate Lean certificate handles the other disconnected normal by checking products of truth tables and binding each bit to its χ coordinate. [Second disconnected orbit](second-orbit/README.md)
+The other five disconnected normals also require exactly five AND gates. Their shared proof transports a packed truth-table obstruction into the same circuit model and rotates the entire family of requested outputs. [Second disconnected orbit and full replay](second-orbit/README.md)
+
+A single theorem now gives the exact minimum for every one of the 31 four-dimensional spaces. The 21 connected normal masks require four AND gates. The ten disconnected normal masks require five. [Complete theorem, source replay and compiler receipt](exact31/README.md)
 
 Use Lean 4.36.0 and Mathlib revision `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. From that Mathlib checkout run the command below with the source's path. The final command in the file prints the theorem's axioms.
 

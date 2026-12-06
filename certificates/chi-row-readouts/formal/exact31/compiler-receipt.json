@@ -1,0 +1,107 @@
+{
+  "result": "pass",
+  "theorem": "ChiExact31.exact",
+  "scope": "standalone source-only Lean compile at trust zero; no precompiled research modules",
+  "lean_version": "4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "compiler_flags": [
+    "--trust=0",
+    "-j1",
+    "-s",
+    "65536"
+  ],
+  "replay_exit_code": 0,
+  "source_sha256": {
+    "Exact31.lean": "0fa2f9bbdbf9068b733aaca9e36acd30f4095d6cb7b95a9ed09552317722acdc",
+    "assemble.py": "20567657e8b582e456c8ee0cc6bf3a41773f29aa64b9790132734b11cc4ac976",
+    "replay.sh": "53384461cd99e74f95c405a52c6a915705bef34f2fd9c057dd92ec62aa5ff9f7",
+    "sources/AllHyperplaneUpper.lean": "9ef681f348397691d860e34075118f448bba8540ce8d2aec2f2866658aee29c0",
+    "sources/Circuit.lean": "53b859e31c39d139caae8899eb80135ac03754fa65c0b9f770355acf16eae4b6",
+    "sources/Functional.lean": "7bd7bb6c55269ffb3d4cfe42d33489c95b428e2fe903c58bc964c46daed92fba",
+    "sources/Geometry11.lean": "e6d06d92ac9a963494ce944bc242a03758a1ffb59949d211bf335802d352a48c",
+    "sources/HyperData.lean": "f6dfb2c49cb3b80dc735b387b914f7f339239924b7cecac758d04d94f47231f3",
+    "sources/Hyperplane.lean": "82b57a0c757895e52ce94a30599250a858d1548aae5a539185d5c773360858bd",
+    "sources/HyperplaneLower.lean": "95884f157c41252eb0c1d0a2555baf402e534865df498da60f04a757f0ae91d5",
+    "sources/Logic.lean": "b4e0a0f97b080e94c5d86a22ce910871e0c511336b938e2abb3f0fa6b479ab67",
+    "sources/native-source.json": "a124fb683c3c8ba28327b8c953e077691646a3ffc43ac37b5f0b514b7e0b4c71",
+    "sources/Numeric.lean": "4b4c78e22305b1753a24190eace0952c82c665e954b10622e09845f18def1606",
+    "sources/Orbit.lean": "d73ccaa5971270e54514e34154edbfac9fde740e09c1682a9477670e1a5a4484",
+    "sources/Rotation.lean": "3fa59fd6f866023cb8adeb1f09ff14d3f354464a1c6a45c36961a4d561c8fa19",
+    "sources/SecondCost.lean": "b3403e5fedbece6ef32fe753e6b8f7990d7f6bbe7ec2733802462b83e58a3ad2",
+    "sources/SecondOrbit.lean": "0a44d54923f3980f03f9002d1f64f8be995c21d256f22d0edc9a09df4cdb4d46"
+  },
+  "combined_source_bytes": 79103,
+  "combined_source_sha256": "83b5fd3363ecc5e1ee34b60a6186a8d6d7aabcb0ea8eb28993a5327dd4810ec1",
+  "axioms": {
+    "ChiRotation.costs_rename": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChiRotation.exactFipsBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChiRotation.exactFipsHyperplane": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChiClosure11.mask_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ChiClosure11.no_product_outside": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChiClosure11.outside_coordinates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ChiClosure11.Functional.product_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChiSecondOrbit.exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChiReadoutUpper.hyperplane": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChiFipsUpper.connectedNormal_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChiFipsUpper.fipsHyperplaneUpper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChiHyperplaneLower.lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChiExact31.disconnectedOrbits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChiExact31.exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "compiler_log": "Combined.lean:286:2: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [c, hd] at h3\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n'ChiRotation.costs_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ChiRotation.exactFipsBasis' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ChiRotation.exactFipsHyperplane' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ChiClosure11.mask_bound' depends on axioms: [propext, Quot.sound]\n'ChiClosure11.no_product_outside' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ChiClosure11.outside_coordinates' depends on axioms: [propext, Quot.sound]\n'ChiClosure11.Functional.product_closed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ChiSecondOrbit.exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ChiReadoutUpper.hyperplane' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ChiFipsUpper.connectedNormal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ChiFipsUpper.fipsHyperplaneUpper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ChiHyperplaneLower.lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ChiExact31.disconnectedOrbits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ChiExact31.exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

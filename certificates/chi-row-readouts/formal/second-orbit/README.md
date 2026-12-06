@@ -6,7 +6,7 @@ Let yᵢ=xᵢ₊₁, with indices modulo five, and write qᵢ=yᵢyᵢ₊₁. Th
 
 `ChiClosure11.no_product_outside` proves that no two trapped functions have a product in the outside coset. If a product equals h, each operand must equal one everywhere h equals one. `mask_bound` checks that the set of trapped functions satisfying this implication contains only the constant one and at most one further function for every outside h. The product of any two functions from such a set is again one of them. `column_bit` proves the meaning of the packed factor-incidence columns, and `trapped_coordinates` and `outside_coordinates` identify the encoded forms. The finite checks use Lean's kernel reduction.
 
-This package certifies the second-orbit product step. The separate circuit dimension and prefix argument is needed to turn it into a four-gate exclusion. The entire 374-subspace census remains available in the parent computational certificate. This package records a pinned local trust-zero replay. It carries no hosted six-checker receipt.
+`ChiSecondOrbit.exact` proves that every rotation of this hyperplane requires exactly five binary AND gates to compute all its readouts together. The circuit can use constants, input bits, saved AND results and arbitrary XORs. The table-to-function correspondence transports the product obstruction into the circuit model. At four gates the dimension bound forces every intermediate wire to stay in the target span. The product obstruction then keeps all wires in a smaller span that lacks a requested output. The five standard χ products give the matching construction. The five normal masks in rotation order are `01011`, `10110`, `01101`, `11010` and `10101`.
 
 ## Replay
 
@@ -17,6 +17,12 @@ bash replay.sh /path/to/pinned-mathlib
 ```
 
 The runner checks the pins, compiles `Numeric.lean` first and checks `Logic.lean` in a separate Lean process, both with `--trust=0`. It keeps generated artifacts in a temporary directory and uses one Lean worker. Expect only `propext`, `Classical.choice` and `Quot.sound` across the reported declarations.
+
+To replay the complete circuit theorem from source on those pins, use a fresh output directory. The runner first builds the [shared Boolean circuit model and rotation proof](../rotations/README.md), then compiles the six second-orbit modules. The final line reports the axioms of `ChiSecondOrbit.exact`.
+
+```sh
+bash replay-circuit.sh /path/to/pinned-mathlib /path/to/output
+```
 
 | Source | SHA-256 |
 | --- | --- |
