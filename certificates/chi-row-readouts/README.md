@@ -13,7 +13,7 @@ This certificate gives the minimum number of binary AND gates for every space of
 
 A subspace of dimension d costs d if the single-coordinate masks and adjacent-pair masks it contains span it. Otherwise it costs d+1. Every minimum has a circuit whose ANDs depend only on linear input forms, so those ANDs can run in parallel. For a dimension-four space, the cost is four exactly when its nonzero normal mask has connected support on the five-cycle, including the full cycle. Otherwise the cost is five. The classification is for a single row. Applying independent row circuits gives upper bounds for chosen readouts on multiple rows.
 
-Lean proves the exact minimum for all 31 four-dimensional output spaces in the same circuit model. A fresh replay from source checks both lower bounds and matching constructions. For the full 374-space catalogue, Lean checks an explicit circuit attaining each listed upper bound. [Exact four-output classification and compiler receipt](formal/exact31/README.md) · [Constructive catalogue](formal/upper/README.md) · [Full written classification](classification.md)
+Lean proves the minimum for every subspace of the five output masks. The replay checks all 374 constructions, the dimension bound and 256 reductions to a hard four-dimensional space. It also proves that every subspace occurs in the catalogue. [Universal result, source and compiler receipt](formal/exact374/README.md) · [Four-output classification](formal/exact31/README.md) · [Independent reduction replay](formal/extensions/README.md)
 
 ## Reproduce
 

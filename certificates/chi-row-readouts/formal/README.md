@@ -14,6 +14,8 @@ The other five disconnected normals also require exactly five AND gates. Their s
 
 A single theorem now gives the exact minimum for every one of the 31 four-dimensional spaces. The 21 connected normal masks require four AND gates. The ten disconnected normal masks require five. [Complete theorem, source replay and compiler receipt](exact31/README.md)
 
+The exact classification extends to all 374 subspaces of the five output masks. Lean verifies that the catalogue covers every subspace, proves the least achievable gate count and connects it to the singleton and adjacent-pair spanning test. [Universal theorem and reproducible proof](exact374/README.md)
+
 Use Lean 4.36.0 and Mathlib revision `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. From that Mathlib checkout run the command below with the source's path. The final command in the file prints the theorem's axioms.
 
 ```sh

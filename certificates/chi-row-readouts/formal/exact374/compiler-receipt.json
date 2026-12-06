@@ -1,0 +1,596 @@
+{
+  "contributor": "Hrishikesh Huilgolkar (@hrishikeshio)",
+  "result": "pass",
+  "scope": "all 374 listed minima and every mask subspace",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "trust_level": 0,
+  "fresh_research_objects": 65,
+  "checked_reduction_rows": 256,
+  "checked_reference_output_identities": 4096,
+  "modules": {
+    "Shared": {
+      "source_sha256": "83b5fd3363ecc5e1ee34b60a6186a8d6d7aabcb0ea8eb28993a5327dd4810ec1",
+      "object_sha256": "afc5c3940d2b9fdd9f04e4b314401ca2e0582dcecf5672b93078ec7bd5f64828",
+      "reported_axioms": {
+        "ChiRotation.costs_rename": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiRotation.exactFipsBasis": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiRotation.exactFipsHyperplane": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiClosure11.mask_bound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiClosure11.no_product_outside": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiClosure11.outside_coordinates": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiClosure11.Functional.product_closed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiSecondOrbit.exact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiReadoutUpper.hyperplane": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiFipsUpper.connectedNormal_iff": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiFipsUpper.fipsHyperplaneUpper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiHyperplaneLower.lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiExact31.disconnectedOrbits": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiExact31.exact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "CatalogueData": {
+      "source_sha256": "8ab6616d158dbf81f9e2ee4a71a8059f13f5c16513daf46a5e0708c06220b540",
+      "object_sha256": "4ccab45cacb536e878e23a57d75b1b40eaec57d3d8cd55675f036ef107da4eb1",
+      "reported_axioms": {}
+    },
+    "Catalogue": {
+      "source_sha256": "cbc87badd0a16d1475007b63d83d1f6cf931a7a4250cc7b7dc09f6ad5c0256a2",
+      "object_sha256": "6b97b833f715fdb1e6ca18e7eb9e40e530b11e025828f1975ea808c74362acd6",
+      "reported_axioms": {
+        "ChiReadoutUpper.catalogueUpper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiReadoutUpper.connectedNormalCount": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "CatalogueFips": {
+      "source_sha256": "36e74aeba401e80224c425fcce73b49c2d3927211ecaf4a63fb46323759d41ba",
+      "object_sha256": "bf9b02568bf9c4dd2f143c6a31f8c6aa037ab48f7a056bd7c4dbbf1cecf0b849",
+      "reported_axioms": {
+        "ChiCatalogueBridge.catalogueProgram": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LinearGates": {
+      "source_sha256": "5c84c756c21e3d623f9774c94130283a2c2155c4c1bc21a509cbd255fcce5562",
+      "object_sha256": "fd3b5fbdf55ea22a6786fae93fc2349aa6c0f1173e20fc1f75efa172689a544e",
+      "reported_axioms": {
+        "ChiLinearGates.costs_free_equiv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiLinearGates.costs_linear_equiv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "SpaceLower": {
+      "source_sha256": "739ea13fc5cbe2a8270d1f1e327de1b7083bdbb4aef28eea766e1528513ddc0c",
+      "object_sha256": "f5ec9757114c5730d0c99ccead48385d3e1b1df8494924597244c6a7653adfef",
+      "reported_axioms": {
+        "ChiSpaceLower.lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiSpaceLower.step_span": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Semantics": {
+      "source_sha256": "22ba2b4aaff18c0b6f084a1248c6671b168e6ec9865833c69273aaca762f095f",
+      "object_sha256": "ba456922d3e5a720c4666d67b6431c09abee9aa5702daae357f4019d75a2823f",
+      "reported_axioms": {
+        "ChiReduction.lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FiniteBridge": {
+      "source_sha256": "d715e20c423271658f7f00ffc2f360588e5a833b1f0fddcde18579a7b7fed193",
+      "object_sha256": "a98b771440322199282ac68b0c426822b04263953b2ab6828ed87e3ecf7ee036",
+      "reported_axioms": {
+        "ChiFiniteBridge.certifiedLower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "MaskEncoding": {
+      "source_sha256": "1a28f423a4fdf6e480a03d60d3e3e47c4ea46e78bea0b7659840f72b1455735c",
+      "object_sha256": "5f6a52fc800e77fc9584733f940ff74141d9c085bc7bdbde0aa3a5501bddaf2e",
+      "reported_axioms": {}
+    },
+    "Cardinality": {
+      "source_sha256": "374eaa72004662251a1f539382f9ad125be78cd91e32b238665b96214bbf74d6",
+      "object_sha256": "91d2ba79ceb11fdeb82caa3758fb780e0e74a1aa735193801cfeed4e07ee143c",
+      "reported_axioms": {
+        "ChiCoverage.finrank_masks": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "CostRule": {
+      "source_sha256": "d8ac3e936139be0b3b7287dbc1ae3bd2c4a9b4adbf2edb7e81c8a8f3cf143a29",
+      "object_sha256": "6eae9fc5fdbe70605e1a337a51068e7342dd7ff27448796a25e33f81d5c64629",
+      "reported_axioms": {
+        "ChiCostRule.cost": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Association": {
+      "source_sha256": "fecc5bae67af3ce7d852783b8c166f3d5b834ff7026a7ad115b5bea851f3f098",
+      "object_sha256": "5017c0376006b3840cd9c440543cf0fa6204449bf1e1b55fbbe7fab00242bb93",
+      "reported_axioms": {
+        "ChiAllResults.exactExpensive": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "DimensionLink": {
+      "source_sha256": "e635998b87c88e55ad799355847d7e8daf5b6b925323d2a4d5f721fd0ba51a28",
+      "object_sha256": "3e8b0af841f9c615ddcbbd7d893bd8735f95887b2c28e964a0c5c3331c99c4e5",
+      "reported_axioms": {
+        "ChiAllResults.exactRepresented": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "KeyShape": {
+      "source_sha256": "92a3dbdfe374eb063381adecf4e01dd72fc4d08d87b2f210ec5752d0f135b478",
+      "object_sha256": "c84109f7082a9cb3bc9d4c18620d5788048eb0cc29e398a65f99b9d553cd4fb8",
+      "reported_axioms": {
+        "ChiAllResults.checkedDistribution": [
+          "propext"
+        ]
+      }
+    },
+    "Packed00": {
+      "source_sha256": "c465373e37b6a0402cfe6ffb3b07aa2bcaef9ce3a02f945beab5c16a427acc85",
+      "object_sha256": "b905fffc97c5660f2ad60c01917104e5365d4737b1a0a3957438bf483e5308f0",
+      "reported_axioms": {}
+    },
+    "Packed01": {
+      "source_sha256": "53eacaa128e8e1c6849855f6ead1177ea6e76e0a53b5702a9c56f4c69a6d7c26",
+      "object_sha256": "2d5bb27a45d8c2d59ba07136f884f40052521ae925e7da9439705faae67698e2",
+      "reported_axioms": {}
+    },
+    "Packed02": {
+      "source_sha256": "e29d14bc926a2bff7214524ca64cb6b345df3c5a208c964a53de8c31987fe6d5",
+      "object_sha256": "2af3d5c5040740d09bf504b20d6dd0269bcaddc0c53473d040525153b608362e",
+      "reported_axioms": {}
+    },
+    "Packed03": {
+      "source_sha256": "e9b86656cf35c466a00ecb596702fc63ef3dd5745aa10572c69a779949a38d78",
+      "object_sha256": "eca10dc25be909ff1434a524a8e6d3f236456c3d20053e103b067f390da52740",
+      "reported_axioms": {}
+    },
+    "Packed04": {
+      "source_sha256": "e5e1125c59190749821e7d0b6adeec03f35de555452cb9bbaecf9aff3af0c632",
+      "object_sha256": "50798804f9f1b45f22642f218d27d9d16f43ac0ed8fa7e7d465c114814868fab",
+      "reported_axioms": {}
+    },
+    "Packed05": {
+      "source_sha256": "cbe08fb53dcceb6efe41e6835a88bc62abbe431c74517f72665eabee277224dc",
+      "object_sha256": "8a1f09b341447693eaea549d7c086842a7ff39dfd72649a0746424ac1fcd2dbe",
+      "reported_axioms": {}
+    },
+    "Packed06": {
+      "source_sha256": "500eb1d3c32352d02dbf35ea3c084e09457b15d1eb332129c565ac416e90e371",
+      "object_sha256": "407aae48c9fc40c462bd3aa1e00c3a597322c4220eba9b81406ca36b36e7f745",
+      "reported_axioms": {}
+    },
+    "Packed07": {
+      "source_sha256": "37f8de3a2e08c9df04b2e7e683197b16897c4e555fdfe007fa4862bbbf6b2a89",
+      "object_sha256": "bb27548b01b9470fdf63e6ff21f8075bec9e009b2c0bac257fde771874a225f0",
+      "reported_axioms": {}
+    },
+    "Packed08": {
+      "source_sha256": "e1d879e6b9d550b41e9e3f3ca36868a0983791b1083fb8c51e5f53722d0fbf52",
+      "object_sha256": "f07b75938c1a290227520e8adcc40d8a530dd82f6d72353c075caa468085acad",
+      "reported_axioms": {}
+    },
+    "Packed09": {
+      "source_sha256": "14abef6ffedf7d918cd53a0283a95801c8568b9026193be6be70c359d225e952",
+      "object_sha256": "83fd21ea66411985df0d6f54c8095038ad6d4684884a5cf72d491d49e6e10903",
+      "reported_axioms": {}
+    },
+    "Packed10": {
+      "source_sha256": "67c3ef6f7042c458881d4f36d34d3a2c081fe24260b09f12fcdc999d891b4b36",
+      "object_sha256": "b329e6d48b43f8a505d1df4c4abf28c1e02b122a1bd971b695ae15f1e4db08ab",
+      "reported_axioms": {}
+    },
+    "Packed11": {
+      "source_sha256": "2d7c7c09c3635981e1f183ddac5352be4a542eb7a7a5e34419eb8f57dff6fc78",
+      "object_sha256": "019fb486d0677b99e389f2df6ea010ca4f1595e008e4fb1cd120f06033579594",
+      "reported_axioms": {}
+    },
+    "Packed12": {
+      "source_sha256": "a28c8beeb8f410e327a501dae1f982dc875e38454e47c53b83bcd751782e5d15",
+      "object_sha256": "84029e4ed06577e40e3d6d34fcb1dc1cb0527a0143a75fc342812b380da677fa",
+      "reported_axioms": {}
+    },
+    "Packed13": {
+      "source_sha256": "164c3caffc2b6ada20728c5ed3178fac149ffec543420664da0caeb1765750e2",
+      "object_sha256": "d9c1280fb074ac506d8f778c3bdb63e7c77c11cd65d446c2024ca2778d6dc33d",
+      "reported_axioms": {}
+    },
+    "Packed14": {
+      "source_sha256": "fd32dcaa9a527c9da7309c7d5f319575df8be96e9cd91f2a6057ad71c16a1025",
+      "object_sha256": "29ae8ef10902b9bb560df31d38fbb7e3dfc95c50848458b1c62f3f94ad61044b",
+      "reported_axioms": {}
+    },
+    "Packed15": {
+      "source_sha256": "01a1a906c0c2e1238850289b4346846b9159aa62a5489a28e9525cef27f7cf0e",
+      "object_sha256": "411f160599e71ca8de633926cd6ae81937f43b32cdb4db7be32c6bffdd7883d8",
+      "reported_axioms": {}
+    },
+    "Packed16": {
+      "source_sha256": "708c366289b1cef69b8a46fd3b92f98692edceff95f7a0dad344f4f18f2a7c0d",
+      "object_sha256": "fa19c4d034d9b72b4720bbadd0b8710f14f181364bd5cf8a4f6c129418b89344",
+      "reported_axioms": {}
+    },
+    "Packed17": {
+      "source_sha256": "edf05cfa6b0cb7d30f35da187203d798ff257b1a6e13791bed970f0f21a36175",
+      "object_sha256": "3ce55a4e823c1887517dcb750b1b4123e6f70f6947caaa107300cab7311c2437",
+      "reported_axioms": {}
+    },
+    "Packed18": {
+      "source_sha256": "c32d0ab7f31c367d77a3794776aacb5d0a1d06e0c8904276660447c06b96d58d",
+      "object_sha256": "2ce88f97d4a85851126a2d9e017c65340aa4b7032ad06e1a31b9cee6e6f86080",
+      "reported_axioms": {}
+    },
+    "Packed19": {
+      "source_sha256": "d6c6646dd2d1b618cab678e312c3471547c1f1c63840e32a789ba8a94fa9ec0c",
+      "object_sha256": "754f78e2399dd52562a6e09f41875159a725ebcabf5ebe55f3d99fa88fc71389",
+      "reported_axioms": {}
+    },
+    "Packed20": {
+      "source_sha256": "870add8a5f6fa8aaa37b38bb1fc3b48ce4934ebc0b6c6cc3dfdfaa5e1fdc9741",
+      "object_sha256": "45b01398d06719d4f839e73398c75b837e0384ac0db24b7fed0643c7c76bdd15",
+      "reported_axioms": {}
+    },
+    "Packed21": {
+      "source_sha256": "7b2cee9aaeb911c4a818ff10780206b5e51eabe826723358887297b0af55ca1d",
+      "object_sha256": "867f5410010cda00bdba18253fb447a5472049831d11dd4aa919e8cb54cb6229",
+      "reported_axioms": {}
+    },
+    "Packed22": {
+      "source_sha256": "fc3fb4b6b802721095fab14032dc0bb22dd05c3d4ddbcdbf5babfe1071fa39bc",
+      "object_sha256": "db4220f7d925719e15b950112181185792c9f11b629ed2173a1e448ff39a7078",
+      "reported_axioms": {}
+    },
+    "Packed23": {
+      "source_sha256": "ed5eed6f48e9acd4220223d368b2e00da7b157c3b1fb85594199cdb9e59582bf",
+      "object_sha256": "6d48dd28bfc7c20b97be1560e4e2754615d25640d0a283776c3c4d839574c6e2",
+      "reported_axioms": {}
+    },
+    "Packed24": {
+      "source_sha256": "d43978d10ee02b5166161d03448e823ffb48dbf8abf9d24902a5dcde6cc3f866",
+      "object_sha256": "f6d5a4dde3fd1e6dbd2ead74e2a98a0d487dec7774a7b0617d463467ae561fb3",
+      "reported_axioms": {}
+    },
+    "Packed25": {
+      "source_sha256": "d28beb9cf6d7f8ddd79e03c707290c1385f7f94cfb5de8047e6e72d41f37944d",
+      "object_sha256": "39a8973096f93ddfc96848bcecb917ea61a7f23c859aea9e5b864a7cb43c0388",
+      "reported_axioms": {}
+    },
+    "Packed26": {
+      "source_sha256": "315d8a3db954426f735b58feb1eac2b5c82201caaf34b8a0638e85304736f0c8",
+      "object_sha256": "761d45d2a9e997b4f7fdaa4f61a3ce98a27d56cc87feaaf332fdf771fd21343b",
+      "reported_axioms": {}
+    },
+    "Packed27": {
+      "source_sha256": "65a8dbe87384c9967945e520389f9ce8e5364d22c7680e1c36a12975b2f9bfc4",
+      "object_sha256": "6180b12c77ebd4f423297808bba08c236cf0d18bd34593f106dcc7626a8ea601",
+      "reported_axioms": {}
+    },
+    "Packed28": {
+      "source_sha256": "1960f7a60cc2eb852d9f4283fae879b145e9e70fda70fe45b10cd6ce1af10a22",
+      "object_sha256": "c1f992a6b31247484ec8b4c0f0c6f88c33f6d74330fa3d3d62866fd417ae3551",
+      "reported_axioms": {}
+    },
+    "Packed29": {
+      "source_sha256": "70e22818e9850b86f8599d280d9a01021d1be56ba57333c76ac65f50243ee4f6",
+      "object_sha256": "b2b83a9344f8e8bc120ec2d93bb6ab278870e74c623349f31b93c88739d34cfb",
+      "reported_axioms": {}
+    },
+    "Packed30": {
+      "source_sha256": "15078182d72eea70b68af34fbb69a34438b2f0fb31c25353390b4cb580fb2db0",
+      "object_sha256": "e667f3bfa745b0addb568aa5297ec4c3889b3554e0b9f58ddc5e2e6f201f4cb6",
+      "reported_axioms": {}
+    },
+    "Packed31": {
+      "source_sha256": "8429c7feb0cdb8c3e4573da2aa4e703b1096608d5756f76733760ec4a5e024b2",
+      "object_sha256": "1f13344ba8a16b52c62dc7457bae9fb9612d518edb1000006c0f9bdb4cda1db0",
+      "reported_axioms": {}
+    },
+    "AllResults": {
+      "source_sha256": "a7f03ae44ed10f5ab73f4788bc8e2f0391d28cf666c980b3d7e2721a372a83d9",
+      "object_sha256": "8bf75df0629b0ddfe7b5952a71e5eb23e9acff0c02f8e543424c2bd540c22ae8",
+      "reported_axioms": {
+        "ChiAllResults.expensiveExact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ListedExact": {
+      "source_sha256": "cd847014fb462a10cb17c025d3089c29940b32d19badbba967715d2e09839bd3",
+      "object_sha256": "405d5b93f282f3076dff386a5831d69375d8c81552f63a5ee5aec7f3df15bce0",
+      "reported_axioms": {
+        "ChiAllResults.uniqueRows": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiAllResults.catalogueExact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ListedRule": {
+      "source_sha256": "d2e5cb0740b94759a981c23cf9e716e1d6115f4afca7098a98ba11685bf968aa",
+      "object_sha256": "f8350940e4e3650850ca7a69b5adbc05004eabc93d04c82551328fdd904b872b",
+      "reported_axioms": {
+        "ChiAllReadouts.exactListed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "MaskKey": {
+      "source_sha256": "dffb6ce0391b169c9f3cd4dd5bf5db780f08899e7c48e34d8be64334ab21c4ca",
+      "object_sha256": "ba931d64497d76616005befa275ebd003bb7d46111ea4accb66bf7b8304053de",
+      "reported_axioms": {}
+    },
+    "ClosureCore": {
+      "source_sha256": "6a1e661fc31ee122d5129b50201f119ed9c7272220b0c22f008c6ee25cbc9c7c",
+      "object_sha256": "a2dfbdaaf09ecd426b22b78327f9c738347c1b4f24d2cc4da4301883852092bd",
+      "reported_axioms": {}
+    },
+    "Translation": {
+      "source_sha256": "72a60b2d7c3f2e8fd99f07f91c0e64b6bed82ffb406321cd1a69e893317d0ec9",
+      "object_sha256": "19eebfdb5eb5de6708ad038c192c3565cdcacf5de54fe0eac9e2c42add115795",
+      "reported_axioms": {
+        "ChiCoverage.grow_bit_kernel": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "CoverageBatch0": {
+      "source_sha256": "3452c1863be6fc5faedbe1444f2740e32fd4be7a399316a9259c1dbb8da685db",
+      "object_sha256": "1cbf718b36519d6d854107cb6603590275690f8c2fa5ac2ba0531ba367eb7e49",
+      "reported_axioms": {}
+    },
+    "CoverageBatch1": {
+      "source_sha256": "a26ebcfdf62f62bc02b6ed7f7e6bc07816f99f831cb7afb557455738e895f49b",
+      "object_sha256": "516f2d2c62a9c959c68717399b3d832e8d3d5fcf55d5f30bf53c9e443a64e058",
+      "reported_axioms": {}
+    },
+    "CoverageBatch2": {
+      "source_sha256": "013869907fe506e1bf61640e505a332b7b101d8a643df583f6b1ed0e0e25402c",
+      "object_sha256": "9a132efcd2c2286a150d9f14869eed55ab19fadedf40ce06d2b335dc4b869406",
+      "reported_axioms": {}
+    },
+    "CoverageBatch3": {
+      "source_sha256": "dcf58cf07e9063249730dd875535f6aac6d33fe4abb05af57f9894222d305d2b",
+      "object_sha256": "dd91bb23a89e0cae238322a00fc05fd33ea4b384040788f58e20dbba3aa9f385",
+      "reported_axioms": {}
+    },
+    "CoverageBatch4": {
+      "source_sha256": "8b74cb9a70895555fbbfff6ca5ca09faf3c62189321b6c8d665ee5cd051ea6e4",
+      "object_sha256": "53886feb31e50a68ef110af95fd04bb30cfdb334812c37ab2b5c3c3a3fc129d9",
+      "reported_axioms": {}
+    },
+    "CoverageBatch5": {
+      "source_sha256": "5b075d75f78d6f649ab0049165cf1d357676bf6e543c8fd3ef81c11a04769418",
+      "object_sha256": "8f0a526ff7904a051ed27b7805f6441bbcbaca115ff8a95f0cc458c5602b9844",
+      "reported_axioms": {}
+    },
+    "CoverageBatch6": {
+      "source_sha256": "55bd9399d1c121535d898bfa17dadb2ce23995a161fb6d7c3b280ce6a92915d2",
+      "object_sha256": "9a3059a2781fa9a28cb536383d95d3fed08e384c919d18f47e50a3af7e38f053",
+      "reported_axioms": {}
+    },
+    "CoverageBatch7": {
+      "source_sha256": "67b842a73c3d2cb98f3f250737a8f64992016a272d25b92faa9cd47402110969",
+      "object_sha256": "888d8fb6f2f7e662e5c4dd5f9c1d858981c990609ebc41cff6a6329f77d40d8b",
+      "reported_axioms": {}
+    },
+    "ClosureCheck": {
+      "source_sha256": "4c0cb9b9548b4b3a0b02b6420159fac9def90ea0a01cc5a831ad9cc285e877ce",
+      "object_sha256": "93f1335449227962ac18a63327443073956f8c904580de148be75dae7f331856",
+      "reported_axioms": {
+        "ChiCoverage.checked": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiCoverage.step": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Coverage": {
+      "source_sha256": "bbb8568d14da2631e5837573e0a0b4e5eb86ce2639b19a5bb05aed5ebff5453d",
+      "object_sha256": "75c22305f3ac3a2f3d0d48e82281d748b719364a493fa28ee90373043aaa6704",
+      "reported_axioms": {
+        "ChiCoverage.complete": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "ChiCoverage.complete_words": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Assembly": {
+      "source_sha256": "cba41c16dadbe1cba3eced694719ddd39ff9e96066c88c590e4edd0a986cf45e",
+      "object_sha256": "bc23254b60370928151e04571da3bf2e42180bb4a311de396d9fd2fc536bdc30",
+      "reported_axioms": {
+        "ChiAllResults.exactSubspacesFromCoverage": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "Complete": {
+      "source_sha256": "aba6d45f86cc3fc411280279b7927e22de941efaad03de13e704cc14dccd8ad8",
+      "object_sha256": "338779c6805041248838fb761a192eaca6ad6f6e0dfcb410c5819a448a690275",
+      "reported_axioms": {
+        "ChiAllResults.exactSubspaces": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "AllReadouts": {
+      "source_sha256": "0cf3fee12cc55e54183ce5f5b992182a5a83a7cea79e2724e9624e1e9f19bd49",
+      "object_sha256": "308903c18cfa7d931665bfebdf00729487ed0548f4fc64babec032b3a56d292d",
+      "reported_axioms": {
+        "ChiAllReadouts.exact": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  },
+  "package_sha256": {
+    "check-axioms.py": "77c1ba1d1022bd228e49815865bcd2f9856cff586bec7b4dc2dd491320878603",
+    "check-modules.sh": "1f30a8b4fe92bd8fa41426b066fde8e06957bdb507ac222e4241991dda6f54b1",
+    "data/packed.json": "946a698eae510e2966bbf61d26b5e51fd367c7510a5dc1f6bb159a15174196a5",
+    "README.md": "dfcccaa8ff66e7bf63c678c137871969fa2f4afd0cdac169bfcbdc986996964d",
+    "replay-common.sh": "effb53f6344b8135ebe65bbc3f24b4f77d9200807b0c76435a77d6d86054e168",
+    "replay-listed.sh": "70d622741706d597ecd5bf8cd04e6022a04d4d34162f268cefe841a363cdf595",
+    "replay-packed.sh": "ea8acb6b401041da81a29951e5b12a279415bc8e2adca81d0d2a70a0d860279a",
+    "replay.sh": "fa6d278ec5e4369598e67e60074587de55330066b4c90127aee385d2a5eb34a0",
+    "src/AllReadouts.lean": "0cf3fee12cc55e54183ce5f5b992182a5a83a7cea79e2724e9624e1e9f19bd49",
+    "src/AllResults.lean": "a7f03ae44ed10f5ab73f4788bc8e2f0391d28cf666c980b3d7e2721a372a83d9",
+    "src/Assembly.lean": "cba41c16dadbe1cba3eced694719ddd39ff9e96066c88c590e4edd0a986cf45e",
+    "src/Association.lean": "fecc5bae67af3ce7d852783b8c166f3d5b834ff7026a7ad115b5bea851f3f098",
+    "src/Cardinality.lean": "374eaa72004662251a1f539382f9ad125be78cd91e32b238665b96214bbf74d6",
+    "src/CatalogueFips.lean": "b673c05c48a3109c1ddb1d7cfd259511647f0a2ad0535f247393dd7f149925ca",
+    "src/ClosureCheck.lean": "4c0cb9b9548b4b3a0b02b6420159fac9def90ea0a01cc5a831ad9cc285e877ce",
+    "src/ClosureCore.lean": "6a1e661fc31ee122d5129b50201f119ed9c7272220b0c22f008c6ee25cbc9c7c",
+    "src/Complete.lean": "aba6d45f86cc3fc411280279b7927e22de941efaad03de13e704cc14dccd8ad8",
+    "src/CostRule.lean": "d8ac3e936139be0b3b7287dbc1ae3bd2c4a9b4adbf2edb7e81c8a8f3cf143a29",
+    "src/Coverage.lean": "bbb8568d14da2631e5837573e0a0b4e5eb86ce2639b19a5bb05aed5ebff5453d",
+    "src/CoverageBatch0.lean": "3452c1863be6fc5faedbe1444f2740e32fd4be7a399316a9259c1dbb8da685db",
+    "src/CoverageBatch1.lean": "a26ebcfdf62f62bc02b6ed7f7e6bc07816f99f831cb7afb557455738e895f49b",
+    "src/CoverageBatch2.lean": "013869907fe506e1bf61640e505a332b7b101d8a643df583f6b1ed0e0e25402c",
+    "src/CoverageBatch3.lean": "dcf58cf07e9063249730dd875535f6aac6d33fe4abb05af57f9894222d305d2b",
+    "src/CoverageBatch4.lean": "8b74cb9a70895555fbbfff6ca5ca09faf3c62189321b6c8d665ee5cd051ea6e4",
+    "src/CoverageBatch5.lean": "5b075d75f78d6f649ab0049165cf1d357676bf6e543c8fd3ef81c11a04769418",
+    "src/CoverageBatch6.lean": "55bd9399d1c121535d898bfa17dadb2ce23995a161fb6d7c3b280ce6a92915d2",
+    "src/CoverageBatch7.lean": "67b842a73c3d2cb98f3f250737a8f64992016a272d25b92faa9cd47402110969",
+    "src/DimensionLink.lean": "e635998b87c88e55ad799355847d7e8daf5b6b925323d2a4d5f721fd0ba51a28",
+    "src/FiniteBridge.lean": "d715e20c423271658f7f00ffc2f360588e5a833b1f0fddcde18579a7b7fed193",
+    "src/KeyShape.lean": "92a3dbdfe374eb063381adecf4e01dd72fc4d08d87b2f210ec5752d0f135b478",
+    "src/LinearGates.lean": "8a77663eca0449997a28159ec0b8447f7734d1fd0cd02e4c1afad0023f8b7cb7",
+    "src/ListedExact.lean": "cd847014fb462a10cb17c025d3089c29940b32d19badbba967715d2e09839bd3",
+    "src/ListedRule.lean": "d2e5cb0740b94759a981c23cf9e716e1d6115f4afca7098a98ba11685bf968aa",
+    "src/MaskEncoding.lean": "1a28f423a4fdf6e480a03d60d3e3e47c4ea46e78bea0b7659840f72b1455735c",
+    "src/MaskKey.lean": "c2a2a00c770b867fc08acef65787e3bac93796ab3eef589852b7e23166a27e90",
+    "src/Semantics.lean": "fbfa598b323383cfd55ac46e149f2e45c54ab2c1f0e60e111dba3ce0a311aceb",
+    "src/SpaceLower.lean": "5689503ab8830f698dc85d48ef56b950e2db3fc0f29c9a08df7aae6ddfe1ca91",
+    "src/Translation.lean": "72a60b2d7c3f2e8fd99f07f91c0e64b6bed82ffb406321cd1a69e893317d0ec9",
+    "stage.py": "0fecaf5b632e0f07321269753afd4aa6df9a3473e53a2d7b03d68c74290f41e2",
+    "write-rows.py": "de8960e61c3774dc0765b473a67a306553a142b3c4682ff091c805c5a341dd6d"
+  }
+}
