@@ -1,0 +1,40 @@
+{
+  "result": "pass",
+  "scope": "standalone exact minimum for the five rotated FIPS chi readout hyperplanes using explicit Boolean Gates and Free",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "compiler_flags": [
+    "--trust=0",
+    "-j1",
+    "-s",
+    "65536"
+  ],
+  "replay_exit_code": 0,
+  "source_sha256": {
+    "native-source.json": "a124fb683c3c8ba28327b8c953e077691646a3ffc43ac37b5f0b514b7e0b4c71",
+    "Rotation.lean": "3fa59fd6f866023cb8adeb1f09ff14d3f354464a1c6a45c36961a4d561c8fa19",
+    "Orbit.lean": "d73ccaa5971270e54514e34154edbfac9fde740e09c1682a9477670e1a5a4484",
+    "assemble.py": "89c635a524b2d34b736df9fa692086da79d2dfe44d8a0cc0cb51b990039bd947",
+    "replay.sh": "06f39966e846b39dd031a60e47d531aa4e93d60ea91c90824944d81d4c5651b3"
+  },
+  "assembled_source_sha256": "26aa4603f92c83a0bc7707c823b92b03878031920cc91737b0b4e8055929e273",
+  "assembled_source_bytes": 23702,
+  "axioms": {
+    "ChiRotation.costs_rename": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChiRotation.exactFipsBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChiRotation.exactFipsHyperplane": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "compiler_log": "Rotations.lean:283:2: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [c, hd] at h3\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n'ChiRotation.costs_rename' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ChiRotation.exactFipsBasis' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ChiRotation.exactFipsHyperplane' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

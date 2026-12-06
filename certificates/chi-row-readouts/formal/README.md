@@ -6,6 +6,12 @@ Consider the output bits of a five-bit Keccak χ row. A circuit must return bit 
 
 The proof rules out four gates symbolically. The six-dimensional space of affine signals grows by at most one dimension per AND. Exposing the four specified outputs requires ten dimensions. At four gates the circuit must therefore remain inside their ten-dimensional span. Comparing selected coefficients of a product shows that every legal product from a particular nine-dimensional subspace stays in that subspace whenever the product belongs to the ten-dimensional span. Its missing direction is one of the requested readouts.
 
+The native PR states the same minimum using explicit lists of gates. A free wire is a constant, an input bit, a saved gate result, or the XOR of two available wires. The paid operation appends the product of two available wires. The public verifier's local dependency audit traced 17,262 declarations to the three standard axioms. Its rendered statement is 16,682 bytes. All six hosted checkers accepted the submitted revision in 144 seconds. [Hosted verification](https://github.com/MuncleUscles/keccak-proving/runs/145901350070) [Native artifact](https://github.com/MuncleUscles/keccak-proving/blob/81968211ddea1fa1ede98932e1806c3883272da4/research/artifacts/chi-five-bit-joint-readouts.json) · [Audit receipt](native-render.json)
+
+Rotating these four outputs preserves the optimum. The formal theorem quantifies over every linear combination of the outputs whose mask is orthogonal to the corresponding rotated normal. This establishes exact cost five for all five rotations of 00101. [Rotation theorem, replay and receipt](rotations/README.md)
+
+A separate Lean certificate handles the other disconnected normal by checking products of truth tables and binding each bit to its χ coordinate. [Second disconnected orbit](second-orbit/README.md)
+
 Use Lean 4.36.0 and Mathlib revision `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. From that Mathlib checkout run the command below with the source's path. The final command in the file prints the theorem's axioms.
 
 ```sh

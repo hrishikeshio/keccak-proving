@@ -1,0 +1,25 @@
+{
+  "theorem": "ChiBoolean.exact",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "reachable": 17262,
+  "artifact_bytes": 18716,
+  "artifact_sha256": "a124fb683c3c8ba28327b8c953e077691646a3ffc43ac37b5f0b514b7e0b4c71",
+  "statement_bytes": 16682,
+  "statement_hash": "02a3e59d8a5a527dce4371b75ac40775d88d3fdf10ec2c6ed5de787b999d57b6",
+  "definitions_hash": "f01d55741fabd3992063806794f07756c396afb07c0ba629926f91ce1a13a5c8",
+  "proof_bytes": 90216985,
+  "proof_sha256": "9c47ed313c454d3b4ed65821514e2b3eec37e3d746a8549f50c621e670b7dac3",
+  "baseline_sha256": "8a46c2ab46a3a6e2dadfae4a51e640780670f71d635417a2b5df47a83e466988",
+  "result": "pass",
+  "referenced_results": [
+    "ChiClosure.product_closed",
+    "ChiClosure.readout_coordinates",
+    "ChiCircuit.exceeds_dimension",
+    "ChiGeometry.dimensions",
+    "ChiGeometry.target_escapes"
+  ]
+}
