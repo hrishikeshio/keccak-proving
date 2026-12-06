@@ -13,6 +13,8 @@ This certificate gives the minimum number of binary AND gates for every space of
 
 A subspace of dimension d costs d if the single-coordinate masks and adjacent-pair masks it contains span it. Otherwise it costs d+1. Every minimum has a circuit whose ANDs depend only on linear input forms, so those ANDs can run in parallel. For a dimension-four space, the cost is four exactly when its nonzero normal mask has connected support on the five-cycle, including the full cycle. Otherwise the cost is five. The classification is for a single row. Applying independent row circuits gives upper bounds for chosen readouts on multiple rows.
 
+Lean also proves that simultaneously returning output bits 1, 3, 4 and the XOR of bits 0 and 2 requires exactly five AND gates. Its lower bound follows from a symbolic multiplication identity and permits arbitrary reuse of earlier gates. A second Lean development checks explicit single-layer constructions for all 374 catalogue entries and gives the upper bounds for every four-dimensional output space. [Five-gate lower bound and construction](formal/README.md) · [Constructive catalogue](formal/upper/README.md) · [Full written classification](classification.md)
+
 ## Reproduce
 
 Use Python 3.10 or later with the standard library. From this directory, the commands regenerate both certificates in a temporary directory and compare them with the committed versions. The independent receipt records elapsed time, so that one field is excluded from the equality check.

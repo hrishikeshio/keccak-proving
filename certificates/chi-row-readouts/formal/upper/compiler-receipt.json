@@ -1,0 +1,49 @@
+{
+  "result": "pass",
+  "scope": "standalone trust-zero constructive upper bounds for the entire hyperplane family and the listed 374 catalogue rows",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "replay_exit_code": 0,
+  "regenerated_tables_byte_identical": true,
+  "compiler_args": [
+    "--trust=0",
+    "-j1",
+    "-s",
+    "65536"
+  ],
+  "source_sha256": {
+    "Circuit.lean": "53b859e31c39d139caae8899eb80135ac03754fa65c0b9f770355acf16eae4b6",
+    "HyperData.lean": "f6dfb2c49cb3b80dc735b387b914f7f339239924b7cecac758d04d94f47231f3",
+    "Hyperplane.lean": "82b57a0c757895e52ce94a30599250a858d1548aae5a539185d5c773360858bd",
+    "CatalogueData.lean": "9cf809dbd3e0c4968689d56782b362f182cbf9fc251690002b178654fff867d1",
+    "Catalogue.lean": "3eebba80fd7c2d18ae9a4c83691afc697d9f284f06ae44d0d290dc40b105ed21",
+    "generate.py": "2d687e4485d153c613636a2a17f4d0282f5472fdf3728db6c2e01668a2fe51fb",
+    "replay.sh": "f9aff11efd8670c76274f9a48edf623b1485ac3fbae87f8aee725f6dceb4041d",
+    "../../verify.py": "a8dcb4f7b8191582b2d8e58ba6580ef4c3cca66ddda160072afe367f93c23443",
+    "../../receipt.json": "8cb6fc8faf87a5ac57f524d1f5d6f959c38541657b80d635d2ab3b6d59e87a75"
+  },
+  "axioms": {
+    "ChiReadoutUpper.hyperplane": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChiReadoutUpper.catalogueUpper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChiReadoutUpper.catalogueCount": [],
+    "ChiReadoutUpper.connectedNormalCount": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "compiler_logs": {
+    "Circuit": "",
+    "HyperData": "",
+    "Hyperplane": "'ChiReadoutUpper.hyperplane' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "CatalogueData": "",
+    "Catalogue": "'ChiReadoutUpper.catalogueUpper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ChiReadoutUpper.catalogueCount' does not depend on any axioms\n'ChiReadoutUpper.connectedNormalCount' depends on axioms: [propext, Quot.sound]\n"
+  }
+}
